@@ -1,7 +1,7 @@
 FROM ghcr.io/mihaiush/build:26.1123.51 AS build
 
 # renovate-vre: datasource=deb packageName=transmission-daemon registryUrl=https://deb.debian.org/debian?suite=testing&components=main&binaryArch=amd64
-ENV TRANSMISSION_VERSION="4.1.4+dfsg-1"
+ENV TRANSMISSION_VERSION="4.1.5+dfsg-1"
 
 # renovate-vre: datasource=github-releases packageName=6c65726f79/Transmissionic
 ENV WEB_VERSION="v1.8.0"
